@@ -51,5 +51,11 @@
     wrap.classList.toggle('open', open);
     toggle.setAttribute('aria-expanded', String(open));
   });
+  // Telefonda sayfa başındayken gizli durur: kapaktaki düğmelerin üstüne binmesin. Kaydırınca belirir.
+  const small = matchMedia('(max-width: 640px)');
+  const sync = () => { host.style.visibility = small.matches && scrollY < innerHeight * 0.5 ? 'hidden' : 'visible'; };
+  addEventListener('scroll', sync, { passive: true });
+  small.addEventListener('change', sync);
+  sync();
   document.body.append(host);
 })();
