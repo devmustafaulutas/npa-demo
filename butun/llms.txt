@@ -4,7 +4,7 @@
 
 ## Sayfalar
 
-- [Ana sayfa](./): NPA'nın kısa anlatımı ve diğer sayfalara giriş
+- [Ana sayfa](./): Ne yaptığımız, dört adımlı çalışma, dört atölye, ihtiyaca göre hizmet seçici ve sık sorulan altı soru
 - [Yaklaşım](./yaklasim.html): Marka Dönüşüm Merkezi yaklaşımı, marka tavrı ve güven ilkeleri
 - [Çalışma](./calisma.html): Keşif, strateji ve uygulama aşamaları, temsili proje, bir teklifte yer alan on başlık
 - [Atölyeler](./atolyeler.html): Reklam ve Kreatif, PR ve İtibar, Deneyim ve Aktivasyon, Kültür ve İK
