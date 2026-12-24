@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://devmustafaulutas.github.io/npa-demo/butun/sitemap.xml
