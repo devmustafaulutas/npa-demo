@@ -4,15 +4,15 @@
 
 ## Sayfalar
 
-- [Ana sayfa](https://devmustafaulutas.github.io/npa-demo/butun/): Ne yaptığımız, dört adımlı çalışma, dört atölye, ihtiyaca göre hizmet seçici ve sık sorulan altı soru
-- [Yaklaşım](https://devmustafaulutas.github.io/npa-demo/butun/yaklasim.html): Marka tavrı, keşif, strateji ve uygulama aşamaları, güven ilkeleri, bir teklifte yer alan on başlık
-- [Hakkımızda](https://devmustafaulutas.github.io/npa-demo/butun/hakkimizda.html): NPA nedir, dört atölye, hizmet paketleri ve tüm uzmanlık alanları
-- [Blog](https://devmustafaulutas.github.io/npa-demo/butun/blog/): Marka, iletişim ve karar üzerine kısa yazılar
-- [İletişim](https://devmustafaulutas.github.io/npa-demo/butun/iletisim.html): Görüşme planlama
+- [Ana sayfa](https://www.nicheprojectagency.com/): Ne yaptığımız, dört adımlı çalışma, dört atölye, ihtiyaca göre hizmet seçici ve sık sorulan altı soru
+- [Yaklaşım](https://www.nicheprojectagency.com/yaklasim.html): Marka tavrı, keşif, strateji ve uygulama aşamaları, güven ilkeleri, bir teklifte yer alan on başlık
+- [Hakkımızda](https://www.nicheprojectagency.com/hakkimizda.html): NPA nedir, dört atölye, hizmet paketleri ve tüm uzmanlık alanları
+- [Blog](https://www.nicheprojectagency.com/blog/): Marka, iletişim ve karar üzerine kısa yazılar
+- [İletişim](https://www.nicheprojectagency.com/iletisim.html): Görüşme planlama
 
 ## Blog yazıları
 
-- [Beğenmek karar değildir.](https://devmustafaulutas.github.io/npa-demo/butun/blog/begenmek-karar-degildir/): Bir markanın görünüşü konuşulurken soru kolayca “Beğendik mi?”ye döner. Marka Dönüşüm Merkezi NPA işe ihtiyaçtan başlar, kararın gerekçesini açıklar.
-- [Bir marka sürekli kendini anlatıyorsa, bir yerde bir şey kaçırıyordur.](https://devmustafaulutas.github.io/npa-demo/butun/blog/marka-surekli-kendini-anlatiyorsa/): Dijitalde marka olmak sürekli ürün göstermek değildir. İnsanlar neden bazı markaları görür görmez tanır, bazılarını ise hiç hatırlamaz?
-- [İndirim neden her zaman iyi bir fikir gibi gelir?](https://devmustafaulutas.github.io/npa-demo/butun/blog/indirim-neden-iyi-bir-fikir-gibi-gelir/): İndirim hızlı sonuç verir, sürekli yapıldığında ise müşteriye beklemeyi öğretir. İndirim ne zaman doğru cevaptır, ne zaman markanın sesini kısar?
-- [Değişen SEO: yeni dönemde aranmak ve seçilmek ne anlama geliyor?](https://devmustafaulutas.github.io/npa-demo/butun/blog/degisen-seo/): GEO nedir, SEO neden değişti? Klasik SEO ile yeni dönemin farkını, anahtar kelimenin yeni rolünü ve yapay zekânın içeriği nasıl seçtiğini anlatıyoruz.
+- [Beğenmek karar değildir.](https://www.nicheprojectagency.com/blog/begenmek-karar-degildir/): Bir markanın görünüşü konuşulurken soru kolayca “Beğendik mi?”ye döner. Marka Dönüşüm Merkezi NPA işe ihtiyaçtan başlar, kararın gerekçesini açıklar.
+- [Bir marka sürekli kendini anlatıyorsa, bir yerde bir şey kaçırıyordur.](https://www.nicheprojectagency.com/blog/marka-surekli-kendini-anlatiyorsa/): Dijitalde marka olmak sürekli ürün göstermek değildir. İnsanlar neden bazı markaları görür görmez tanır, bazılarını ise hiç hatırlamaz?
+- [İndirim neden her zaman iyi bir fikir gibi gelir?](https://www.nicheprojectagency.com/blog/indirim-neden-iyi-bir-fikir-gibi-gelir/): İndirim hızlı sonuç verir, sürekli yapıldığında ise müşteriye beklemeyi öğretir. İndirim ne zaman doğru cevaptır, ne zaman markanın sesini kısar?
+- [Değişen SEO: yeni dönemde aranmak ve seçilmek ne anlama geliyor?](https://www.nicheprojectagency.com/blog/degisen-seo/): GEO nedir, SEO neden değişti? Klasik SEO ile yeni dönemin farkını, anahtar kelimenin yeni rolünü ve yapay zekânın içeriği nasıl seçtiğini anlatıyoruz.
